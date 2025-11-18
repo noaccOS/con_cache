@@ -1,6 +1,8 @@
 defmodule ConCache.LockSupervisor do
   @moduledoc false
 
+  alias Horde.Registry
+
   def child_spec(n_partitions) do
     %{
       id: __MODULE__,

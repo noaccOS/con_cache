@@ -2,6 +2,7 @@ defmodule ConCache.Owner do
   @moduledoc false
 
   use GenServer
+  alias Horde.Registry
   import Bitwise
 
   defstruct ttl_check: nil,
